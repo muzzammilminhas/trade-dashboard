@@ -2,6 +2,8 @@
 
 A React-based trading analytics dashboard for reviewing a synthetic XAUUSD ICT liquidity sweep and fair value gap backtest. The app presents performance metrics, equity movement, trade history, setup filtering, and strategy analysis in a dark, chart-focused interface.
 
+**[Live Demo →](https://muzzammilminhas.github.io/trade-dashboard/)**
+
 ## Features
 
 - Overview dashboard with total PnL, win rate, profit factor, max drawdown, average risk, and setup hit-rate metrics.
